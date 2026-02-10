@@ -1,6 +1,6 @@
 {
   "name": "mr-utils",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Tampmonkey 工具函数",
   "main": "src/index.js",
   "scripts": {
