@@ -1,0 +1,17 @@
+{
+  "name": "mr-utils",
+  "version": "1.0.0",
+  "description": "Tampmonkey 工具函数",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "rollup -c",
+    "release": "pnpm version patch && git push origin main --tags"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.2",
+  "devDependencies": {
+    "rollup": "^4.57.1"
+  }
+}
