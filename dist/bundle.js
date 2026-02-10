@@ -231,7 +231,7 @@ var MrUtils = (function () {
   // #region GM网络请求 -------------------------------------------------------
 
   /** [功能] 封装 GM_xmlhttpRequest 为 Promise，用法和 fetch 类似 */
-  function gmFetch$1(url, options = {}) {
+  function gmFetch(url, options = {}) {
     return new Promise((resolve, reject) => {
       GM_xmlhttpRequest({
         method: options.method || 'GET',
@@ -318,7 +318,7 @@ var MrUtils = (function () {
 
   var gm = /*#__PURE__*/Object.freeze({
     __proto__: null,
-    gmFetch: gmFetch$1,
+    gmFetch: gmFetch,
     gmGetValue: gmGetValue,
     gmPushValue: gmPushValue,
     gmRemoveValue: gmRemoveValue,

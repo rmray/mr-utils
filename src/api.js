@@ -1,3 +1,5 @@
+import { gmFetch } from './gm.js'
+
 let _config = {
   baseUrl: null
 }
